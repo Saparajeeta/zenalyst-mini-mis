@@ -1,0 +1,3 @@
+# No third-party runtime dependencies.
+# Requires Python 3.10+ standard library only (tested on CPython 3.13).
+# Nothing to pip-install for: ./run --input <folder> --output <folder>

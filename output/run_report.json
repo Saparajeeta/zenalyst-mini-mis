@@ -1,0 +1,381 @@
+{
+  "input_dir": "data",
+  "output_dir": "output",
+  "database": "output/mis.db",
+  "sources": {
+    "sap": {
+      "file": "sap_invoices.csv",
+      "rows": 1179,
+      "encoding": "utf-8-sig",
+      "date_formats": {
+        "DD.MM.YYYY": 1179
+      },
+      "by_type": {
+        "Sales": 305,
+        "Purchase": 874
+      },
+      "net_plus_gst_mismatches": [],
+      "nonstandard_references": [
+        {
+          "doc_no": "5100079539",
+          "reference": "HEH-752"
+        }
+      ],
+      "pre_period_invoices": 301
+    },
+    "tally": {
+      "file": "tally_vouchers.csv",
+      "rows": 785,
+      "encoding": "utf-8-sig",
+      "date_formats": {
+        "D-Mon-YY": 732,
+        "YYYY-MM-DD": 53
+      },
+      "by_type": {
+        "Receipt": 168,
+        "Payment": 611,
+        "Journal": 6
+      },
+      "direction_or_type_warnings": [
+        "RCT-0497"
+      ]
+    },
+    "bank": {
+      "file": "bank_statement.csv",
+      "rows": 981,
+      "encoding": "utf-8-sig",
+      "date_formats": {
+        "DD/MM/YYYY": 981
+      },
+      "running_balance_breaks": [],
+      "value_date_differs_count": 0,
+      "blank_ref_lines": 8,
+      "distinct_nonblank_refs": 747,
+      "repeated_ref_values": 226,
+      "rows_with_repeated_ref": 452,
+      "repeat_ref_occurrences": 226,
+      "fee_rows_repeating_parent_ref": 226
+    }
+  },
+  "resolved_files": {
+    "opening": "opening_balances.json"
+  },
+  "opening": {
+    "as_of": "2026-07-01",
+    "tally_paise": "3,64,50,000.00",
+    "bank_paise": "3,64,50,000.00",
+    "note": "Books and bank agreed on 30 June 2026."
+  },
+  "party_resolution": {
+    "sap_parties": 51,
+    "tally_ledgers": 59,
+    "tally_party_ledgers": 51,
+    "tally_unresolved": [],
+    "bank_unresolved": [],
+    "tds_rates": {
+      "C10011": {
+        "name": "Aravali Developers Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 6 referenced voucher(s)"
+      },
+      "C10014": {
+        "name": "Godavari Township LLP",
+        "rate": "0.02",
+        "evidence": "learned from 4 referenced voucher(s)"
+      },
+      "C10019": {
+        "name": "Nilgiri Realty Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 2 referenced voucher(s)"
+      },
+      "C10023": {
+        "name": "Sahyadri Infra Developers Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 5 referenced voucher(s)"
+      },
+      "C10027": {
+        "name": "Konark Estates Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 10 referenced voucher(s)"
+      },
+      "C10031": {
+        "name": "Vindhya Housing Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 6 referenced voucher(s)"
+      },
+      "C10036": {
+        "name": "Malabar Coast Properties Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 4 referenced voucher(s)"
+      },
+      "C10040": {
+        "name": "Tungabhadra Builders LLP",
+        "rate": "0.02",
+        "evidence": "learned from 8 referenced voucher(s)"
+      },
+      "C10044": {
+        "name": "Narmada Commercial Spaces Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 6 referenced voucher(s)"
+      },
+      "C10047": {
+        "name": "Chola Heritage Hotels Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 7 referenced voucher(s)"
+      },
+      "C10052": {
+        "name": "Deccan Logistics Parks Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 8 referenced voucher(s)"
+      },
+      "C10058": {
+        "name": "Sundarban Hospitals Trust",
+        "rate": "0.02",
+        "evidence": "learned from 3 referenced voucher(s)"
+      },
+      "C10061": {
+        "name": "Kanchi Educational Society",
+        "rate": "0.02",
+        "evidence": "learned from 7 referenced voucher(s)"
+      },
+      "C10065": {
+        "name": "Brahmaputra Warehousing Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 5 referenced voucher(s)"
+      },
+      "C10070": {
+        "name": "Mahanadi Residency Owners Association",
+        "rate": "0.02",
+        "evidence": "learned from 4 referenced voucher(s)"
+      },
+      "C10073": {
+        "name": "Krishna Valley Villas Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 4 referenced voucher(s)"
+      },
+      "C10078": {
+        "name": "Palar Industrial Estates Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 1 referenced voucher(s)"
+      },
+      "C10082": {
+        "name": "Shivalik Tech Park Pvt Ltd",
+        "rate": "0.02",
+        "evidence": "learned from 3 referenced voucher(s)"
+      },
+      "V20104": {
+        "name": "Sri Balaji Cements Pvt Ltd",
+        "rate": "0.001",
+        "evidence": "learned from 26 referenced voucher(s)"
+      },
+      "V20107": {
+        "name": "Vijayanagar Steel Traders",
+        "rate": "0.001",
+        "evidence": "learned from 21 referenced voucher(s)"
+      },
+      "V20111": {
+        "name": "Sri Lakshmi Sand & Aggregates",
+        "rate": "0.001",
+        "evidence": "learned from 16 referenced voucher(s)"
+      },
+      "V20115": {
+        "name": "Kaveri Ready Mix Concrete Pvt Ltd",
+        "rate": "0.001",
+        "evidence": "learned from 14 referenced voucher(s)"
+      },
+      "V20118": {
+        "name": "Mysore Bricks & Blocks",
+        "rate": "0.001",
+        "evidence": "learned from 14 referenced voucher(s)"
+      },
+      "V20122": {
+        "name": "Annapurna Hardware Stores",
+        "rate": "0.001",
+        "evidence": "learned from 17 referenced voucher(s)"
+      },
+      "V20125": {
+        "name": "Surya Electricals & Cables",
+        "rate": "0.001",
+        "evidence": "learned from 12 referenced voucher(s)"
+      },
+      "V20129": {
+        "name": "Ganesh Plumbing Supplies",
+        "rate": "0.001",
+        "evidence": "learned from 14 referenced voucher(s)"
+      },
+      "V20133": {
+        "name": "Deccan Paints & Coatings",
+        "rate": "0.001",
+        "evidence": "learned from 9 referenced voucher(s)"
+      },
+      "V20136": {
+        "name": "Bharat Tiles & Sanitaryware",
+        "rate": "0.001",
+        "evidence": "learned from 15 referenced voucher(s)"
+      },
+      "V20140": {
+        "name": "Hosur Glass & Aluminium Works",
+        "rate": "0.001",
+        "evidence": "learned from 2 referenced voucher(s)"
+      },
+      "V20143": {
+        "name": "Prakash Timber Depot",
+        "rate": "0.001",
+        "evidence": "learned from 7 referenced voucher(s)"
+      },
+      "V20147": {
+        "name": "Navaratna Steel Rolling Mills Pvt Ltd",
+        "rate": "0.001",
+        "evidence": "learned from 11 referenced voucher(s)"
+      },
+      "V20150": {
+        "name": "Om Sai Waterproofing Solutions",
+        "rate": "0.001",
+        "evidence": "learned from 8 referenced voucher(s)"
+      },
+      "V20154": {
+        "name": "Sri Venkateswara Granites",
+        "rate": "0.001",
+        "evidence": "learned from 4 referenced voucher(s)"
+      },
+      "V20211": {
+        "name": "Ravi Kumar Labour Contractor",
+        "rate": "0.01",
+        "evidence": "learned from 22 referenced voucher(s)"
+      },
+      "V20214": {
+        "name": "Manjunath Shuttering Works",
+        "rate": "0.01",
+        "evidence": "learned from 19 referenced voucher(s)"
+      },
+      "V20218": {
+        "name": "Sri Durga Electrical Contractors",
+        "rate": "0.02",
+        "evidence": "learned from 10 referenced voucher(s)"
+      },
+      "V20221": {
+        "name": "Patil Bar Bending Works",
+        "rate": "0.01",
+        "evidence": "learned from 14 referenced voucher(s)"
+      },
+      "V20225": {
+        "name": "Coastal Fabrication & Welding",
+        "rate": "0.02",
+        "evidence": "learned from 7 referenced voucher(s)"
+      },
+      "V20228": {
+        "name": "Basavanna Painting Contractors",
+        "rate": "0.01",
+        "evidence": "learned from 9 referenced voucher(s)"
+      },
+      "V20232": {
+        "name": "Sai Krupa Earthworks",
+        "rate": "0.02",
+        "evidence": "learned from 11 referenced voucher(s)"
+      },
+      "V20311": {
+        "name": "Hampi Earthmovers & Equipment Hire",
+        "rate": "0.02",
+        "evidence": "learned from 19 referenced voucher(s)"
+      },
+      "V20314": {
+        "name": "Shree Cranes & Hoists",
+        "rate": "0.02",
+        "evidence": "learned from 10 referenced voucher(s)"
+      },
+      "V20318": {
+        "name": "Tumkur Transit Mixers",
+        "rate": "0.02",
+        "evidence": "learned from 11 referenced voucher(s)"
+      },
+      "V20321": {
+        "name": "Raghavendra Scaffolding Rentals",
+        "rate": "0.02",
+        "evidence": "learned from 2 referenced voucher(s)"
+      },
+      "V20411": {
+        "name": "Mehta & Rao Structural Consultants",
+        "rate": "0.10",
+        "evidence": "learned from 1 referenced voucher(s)"
+      },
+      "V20414": {
+        "name": "Iyer Architects LLP",
+        "rate": "0.10",
+        "evidence": "learned from 2 referenced voucher(s)"
+      },
+      "V20418": {
+        "name": "Precision Land Surveyors",
+        "rate": "0.10",
+        "evidence": "learned from 4 referenced voucher(s)"
+      },
+      "V20421": {
+        "name": "SafeSite Security Services",
+        "rate": "0.02",
+        "evidence": "learned from 4 referenced voucher(s)"
+      },
+      "V20425": {
+        "name": "GreenLeaf Testing Laboratories",
+        "rate": "0.02",
+        "evidence": "learned from 9 referenced voucher(s)"
+      },
+      "V20511": {
+        "name": "Nandi Roadlines",
+        "rate": "0.01",
+        "evidence": "learned from 13 referenced voucher(s)"
+      },
+      "V20514": {
+        "name": "Shakti Diesel Suppliers",
+        "rate": "0.001",
+        "evidence": "learned from 6 referenced voucher(s)"
+      }
+    }
+  },
+  "reconciliation": {
+    "subset_calls": 298,
+    "subset_max_eligible": 18,
+    "subset_pool_capped": 0,
+    "duplicates_flagged_pre": 4,
+    "B1_cheque_number": 24,
+    "B2_exact_amount_party_date": 681,
+    "B2_internal_exact": 18,
+    "D1_reference_full": 500,
+    "D2_single_net_of_tds": 264,
+    "D1_reference_part": 9,
+    "D3_multi_invoice_sum": 52,
+    "D1_reference_amount_typo": 1,
+    "D4_part_payment": 1,
+    "B3_many_vouchers_one_bank": 39,
+    "B4_amount_mismatch_single": 4,
+    "B4_amount_mismatch_group": 4,
+    "B5_wrong_side_book_entry": 1,
+    "C1_journal_bank_charges": 229,
+    "C2_journal_interest": 3,
+    "total_links": 1830,
+    "sap_tally_links": 827,
+    "tally_bank_links": 1003
+  },
+  "exceptions": {
+    "unmatched": 6,
+    "duplicate": 4,
+    "amount_mismatch": 6,
+    "needs_review": 1,
+    "total": 17
+  },
+  "checks_passed": [
+    "raw_to_clean_counts",
+    "bank_running_balance",
+    "link_foreign_keys_and_directions",
+    "duplicates_excluded_from_links",
+    "group_sum_capacity",
+    "voucher_allocation_conservation",
+    "one_specific_exception_and_full_coverage",
+    "monthly_opening_plus_ncf_equals_closing",
+    "brs_closes_to_zero",
+    "sql_vs_python_mis_recomputation",
+    "export_readback_parity"
+  ],
+  "checks_failed": {},
+  "strict": false,
+  "elapsed_seconds": 1.458,
+  "status": "ok"
+}

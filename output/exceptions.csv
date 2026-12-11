@@ -1,0 +1,18 @@
+source,record_id,exception_type,note
+tally,PMT-1841,duplicate,Same payment entered twice (see PMT-1831)
+tally,RCT-0424,amount_mismatch,Bank credit is Rs 23.60 less than the voucher: customer's bank deducted charges
+tally,PMT-1888,amount_mismatch,"Voucher says 1,05,686.66, bank paid 1,05,668.66"
+bank,T26071700170,unmatched,Bank charge not booked in Tally
+tally,RCT-0433,amount_mismatch,Bank credit is Rs 17.70 less than the voucher: customer's bank deducted charges
+tally,PMT-2043,duplicate,Same payment entered twice (see PMT-2030)
+bank,T26081200447,unmatched,Bank charge not booked in Tally
+tally,RCT-0485,amount_mismatch,"Combined vouchers RCT-0484, RCT-0485 total Rs 5,15,650.86 vs bank T26081700479 Rs 5,15,639.06: Rs 11.80 less at bank (bank charges deducted); carried on last voucher of group"
+tally,RCT-0497,needs_review,"Booked as Receipt (bank in) on Safesite Security for Rs 88,021.11, but narration says 'Being payment to Safesite Security' and bank T26082100562 is out; book balance is off by Rs 1,76,042.22 until reversed"
+tally,RCT-0530,amount_mismatch,Bank credit is Rs 29.50 less than the voucher: customer's bank deducted charges
+tally,RCT-0543,amount_mismatch,"Combined vouchers RCT-0542, RCT-0543 total Rs 11,31,252.06 vs bank T26091400789 Rs 11,31,222.56: Rs 29.50 less at bank (bank charges deducted); carried on last voucher of group"
+tally,PMT-2325,duplicate,Same payment entered twice (see PMT-2322)
+tally,PMT-2361,duplicate,Same payment entered twice (see PMT-2354)
+tally,PMT-2383,unmatched,"Payment of Rs 1,35,946.12 (Vijayanagar Steel) booked 2026-09-28 not on bank statement through 2026-09-30; in clearing / cut-off timing"
+tally,PMT-2399,unmatched,"Payment of Rs 60,165.22 (Balaji Cements (Sri)) booked 2026-09-29 not on bank statement through 2026-09-30; in clearing / cut-off timing"
+tally,PMT-2401,unmatched,"Payment of Rs 1,45,838.90 (Navaratna Steel Mills) booked 2026-09-30 not on bank statement through 2026-09-30; in clearing / cut-off timing"
+tally,RCT-0578,unmatched,"Receipt of Rs 6,04,860.76 (Narmada Comm. Spaces) booked 2026-09-30 not on bank statement through 2026-09-30; in clearing / cut-off timing"

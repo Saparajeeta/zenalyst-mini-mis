@@ -1,0 +1,30 @@
+# Local input data & credentials (pass --input at runtime; keys via environment only)
+data/
+.env
+.env.*
+*.csv.sample
+
+# Python caches & virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local SQLite databases & WAL sidecars (recreated by run)
+*.db
+*.db-wal
+*.db-shm
+
+# Regenerated run artifacts
+output/open_items.csv
+output/standard_records.csv
+output/compiled_rules.json
+output/rule_review.md
+scratch/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

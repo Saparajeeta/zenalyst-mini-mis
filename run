@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""Executable entrypoint: ./run --input <folder> --output <folder> (also: python run ...)."""
+
+import sys
+
+if sys.version_info < (3, 10):
+    sys.stderr.write(
+        "Zenalyst Mini MIS requires Python 3.10 or newer (found {}.{}.{}).\n"
+        "Install Python 3.10+ from https://www.python.org/downloads/ and re-run "
+        "(Windows: py -3.10 run ...).\n".format(*sys.version_info[:3])
+    )
+    raise SystemExit(1)
+
+# Never let a legacy Windows pipe codepage (e.g. cp1252) crash on '₹' / box glyphs.
+for _stream in (sys.stdout, sys.stderr):
+    _reconf = getattr(_stream, "reconfigure", None)
+    if callable(_reconf):
+        try:
+            _reconf(errors="replace")
+        except (OSError, ValueError):
+            pass
+
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from mis.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main())
